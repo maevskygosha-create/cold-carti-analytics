@@ -1963,6 +1963,26 @@
       "source_note": "",
       "quality": "public_platform",
       "collected_at": "2026-12-30T12:53:14.115892+00:00"
+    },
+    {
+      "date": "2026-12-31",
+      "platform": "telegram",
+      "followers": 20828,
+      "status": "ok",
+      "source": "https://t.me/coldcarti",
+      "source_note": "",
+      "quality": "public_platform",
+      "collected_at": "2026-12-31T13:10:40.055883+00:00"
+    },
+    {
+      "date": "2026-12-31",
+      "platform": "yandex",
+      "listeners_monthly": 978219,
+      "status": "ok",
+      "source": "https://music.yandex.ru/artist/6487554",
+      "source_note": "",
+      "quality": "public_platform",
+      "collected_at": "2026-12-31T13:10:45.579761+00:00"
     }
   ]
 }
