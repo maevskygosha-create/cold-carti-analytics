@@ -1983,6 +1983,38 @@
       "source_note": "",
       "quality": "public_platform",
       "collected_at": "2026-12-31T13:10:45.579761+00:00"
+    },
+    {
+      "date": "2027-01-01",
+      "platform": "telegram",
+      "followers": 20831,
+      "status": "ok",
+      "source": "https://t.me/coldcarti",
+      "source_note": "",
+      "quality": "public_platform",
+      "collected_at": "2027-01-01T13:42:55.051090+00:00"
+    },
+    {
+      "date": "2027-01-01",
+      "platform": "tiktok",
+      "followers": 35000,
+      "likes": 410700,
+      "posts": 6,
+      "status": "ok",
+      "source": "https://www.tiktok.com/@coldcarti",
+      "source_note": "",
+      "quality": "public_platform",
+      "collected_at": "2027-01-01T13:42:55.051090+00:00"
+    },
+    {
+      "date": "2027-01-01",
+      "platform": "yandex",
+      "listeners_monthly": 981781,
+      "status": "ok",
+      "source": "https://music.yandex.ru/artist/6487554",
+      "source_note": "",
+      "quality": "public_platform",
+      "collected_at": "2027-01-01T13:42:59.757654+00:00"
     }
   ]
 }
